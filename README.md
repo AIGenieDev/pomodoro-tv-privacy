@@ -1,8 +1,11 @@
 # Privacy Policy – Pomodoro TV: Aesthetic Timer
 
 **App name:** Pomodoro TV: Aesthetic Timer
+
 **Developer:** Silicon Genie
+
 **Contact:** silicongeni@gmail.com
+
 **Effective date:** November 30, 2026
 
 This Privacy Policy describes how Silicon Genie ("we") handles information in the app Pomodoro TV: Aesthetic Timer on Google Play.
@@ -31,4 +34,5 @@ This policy may be updated from time to time. Changes will be posted on this pag
 
 ## Contact
 Silicon Genie
+
 Email: silicongeni@gmail.com
