@@ -5,7 +5,7 @@
 **Contact:** silicongeni@gmail.com
 **Effective date:** November 30, 2026
 
-This Privacy Policy describes how Silicon Genie ("we") handles information in the app Pomodoro TV: Aesthetic Timer (com.vista.frametvweather) on Google Play.
+This Privacy Policy describes how Silicon Genie ("we") handles information in the app Pomodoro TV: Aesthetic Timer on Google Play.
 
 ## Information Collection
 The app does not require an account and does not ask for personal information such as your name, email or contacts.
@@ -20,7 +20,6 @@ The app requests approximate location permission only to provide location-based 
 ## Third-Party Services
 - **Google Play Billing** – processes the optional Premium subscription. We never receive your payment details. https://policies.google.com/privacy
 - **Google Mobile Ads (AdMob)** – may collect device identifiers such as the Advertising ID and IP address to serve and measure ads. https://policies.google.com/technologies/partner-sites
-- **Cloudflare** – content delivery. https://www.cloudflare.com/privacypolicy/
 
 We do not sell your personal information.
 
